@@ -3,7 +3,7 @@
 A configurable Python solver that chooses questions or guesses by maximizing
 **exact expected information gain** over a finite set of candidates.
 
-The project began as a solver for LoLdle, a champion-identification game. The
+The project began as a solver for LoLdle, a champion-identification game based on the video game "League of Legends". The
 original prototype estimated attribute probabilities independently and then
 used separate hand-written elimination rules. This rewrite uses one complete
 feedback function for both scoring and filtering, so the two operations cannot
