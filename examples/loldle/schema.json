@@ -1,0 +1,12 @@
+{
+  "identity_field": "name",
+  "attributes": [
+    {"name": "gender", "rule": "set_overlap"},
+    {"name": "positions", "rule": "set_overlap"},
+    {"name": "species", "rule": "set_overlap"},
+    {"name": "resource", "rule": "set_overlap"},
+    {"name": "rangetype", "rule": "set_overlap"},
+    {"name": "regions", "rule": "set_overlap"},
+    {"name": "release", "rule": "ordered_numeric"}
+  ]
+}
